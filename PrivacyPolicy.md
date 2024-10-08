@@ -1,5 +1,5 @@
 
-This privacy policy applies to the Gacha matching app (hereby referred to as "Application") for mobile devices that was created by Manyataf (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+This privacy policy applies to the Gacha matching app (hereby referred to as "Application") for mobile devices that was created by Manyataf (hereby referred to as "Service Provider") as a Free service. 
 
 
 Information Collection and Use
@@ -14,9 +14,6 @@ The Application does not gather precise information about the location of your m
 
 
 The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
-
-
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
 
 
 Third Party Access
